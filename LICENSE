@@ -1,0 +1,20 @@
+SOFTWARE END USER LICENSE AGREEMENT (EULA)
+Plugin Name: MIC dev toolbox
+Copyright: © 2025 mason. All rights reserved.
+This End User License Agreement ("Agreement") is a legal agreement between you and [Insert Your Name or Company Name] ("Licensor") for the software product identified above ("Software").
+1. LICENSE GRANT
+Licensor grants you a non-exclusive, non-transferable, limited license to download, install, and use the compiled binary version of the Software within JetBrains IDEs, subject to the terms of this Agreement.
+2. PROPRIETARY RIGHTS AND CLOSED SOURCE
+The Software is licensed, not sold. All intellectual property rights in the Software remain the property of the Licensor. This Software is closed-source. You acknowledge that you do not have any right to access, view, or modify the source code of the Software.
+3. RESTRICTIONS
+You agree NOT to, and you will not permit others to:
+Decompile, reverse engineer, disassemble, or attempt to derive the source code of the Software.
+Modify, adapt, or create derivative works based upon the Software.
+Rent, lease, sell, sublicense, or redistribute the Software to any third party without prior written consent from the Licensor.
+Remove or alter any copyright notices, trademarks, or other proprietary markings on the Software.
+4. DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET YOUR REQUIREMENTS OR THAT ITS OPERATION WILL BE UNINTERRUPTED OR ERROR-FREE.
+5. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE.
+6. TERMINATION
+This Agreement is effective until terminated. Your rights under this license will terminate automatically without notice if you fail to comply with any term(s) of this Agreement. Upon termination, you must cease all use and destroy all copies of the Software.
